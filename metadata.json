@@ -1,0 +1,9 @@
+{
+  "name": "Madio ERP Platinum",
+  "description": "High-performance enterprise workspace for Madio Furniture, MAP Paints, and Doors.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
